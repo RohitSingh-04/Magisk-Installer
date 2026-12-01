@@ -61,6 +61,7 @@ dumpsys package com.rsos.bootstrap | grep INSTALL_PACKAGES
 Expected output includes android.permission.`INSTALL_PACKAGES: granted=true.`
 
 ## Disclaimer
-Modifying system partitions, SELinux permissions, and root/boot components can cause bootloops or data loss if mismatched with your ROM or device. Always keep backups and test carefully.
-
+- Modifying system partitions, SELinux permissions, and root/boot components can cause bootloops or data loss if mismatched with your ROM or device. Always keep backups and test carefully.
+- only suitable for `onclite` device
+  
 Repository: https://github.com/RohitSingh-04/Magisk-Installer
